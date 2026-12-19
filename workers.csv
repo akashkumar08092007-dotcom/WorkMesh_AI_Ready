@@ -1,0 +1,13 @@
+Name,Skill,City,Rate_INR_hr,Rating,Completed_Jobs,Verified,Reviews
+Rahul Sharma,Electrician,Gwalior,350,4.8,64,Yes,"Fixed wiring fast, transparent pricing, arrived on time."
+Amit Verma,Plumber,Gwalior,300,4.5,41,Yes,"Resolved pipe leak quickly, clean work, polite."
+Priya Nair,Math Tutor,Gwalior,500,4.9,89,Yes,"Very clear explanations for calculus and probability."
+Vikram Patel,Electrician,Gwalior,450,4.2,23,No,"Good work but arrived 30 mins late."
+Sneha Gupta,Web Developer,Gwalior,600,4.7,35,Yes,"Built responsive Streamlit and React sites on schedule."
+Rohan Yadav,Carpenter,Gwalior,400,4.6,52,Yes,"Solid furniture repair, fair material costs."
+Neha Joshi,Graphic Designer,Gwalior,450,4.8,47,Yes,"Great posters and reels, fast revisions."
+Karan Singh,AC Technician,Gwalior,550,4.4,30,Yes,"Fixed cooling issue same day, slightly pricey."
+Ananya Rao,Electrician,Indore,380,4.9,72,Yes,"Careful installation, explained costs before starting."
+Mohit Jain,Plumber,Indore,280,4.6,58,Yes,"Quick response and neat repair work."
+Farah Khan,Graphic Designer,Indore,500,4.9,61,Yes,"Strong visual concepts and dependable delivery."
+Dev Mehta,Web Developer,Bhopal,650,4.8,44,Yes,"Delivered a clean business website with good communication."

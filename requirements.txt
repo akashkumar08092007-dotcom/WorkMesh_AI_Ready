@@ -1,0 +1,6 @@
+# Use Python 3.12 on macOS for the most reliable wheel availability.
+streamlit>=1.45,<2.0
+pandas>=2.2,<3.0
+requests>=2.31,<3.0
+python-dotenv>=1.0,<2.0
+snowflake-connector-python>=3.15,<5.0
